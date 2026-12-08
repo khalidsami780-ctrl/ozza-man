@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>OZZA MAN — بطل حلوان الحقيقي</title>
+<meta name="description" content="طير مع أوزة مان فوق شوارع حلوان و النيل: اجمع حلقات O الذهبية و اهرب من الدرونات. A 3D browser game.">
+<meta name="theme-color" content="#05081a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OZZA MAN">
+<meta property="og:url" content="https://ozza-man.pages.dev/">
+<meta property="og:title" content="OZZA MAN — بطل حلوان الحقيقي">
+<meta property="og:description" content="Fly Oza over Helwan's balconies and the Nile at night. Grab the gold O rings, dodge the drones, chase your best score.">
+<meta property="og:image" content="https://ozza-man.pages.dev/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OZZA MAN gameplay: a superhero flying between Helwan apartment blocks at night with gold rings">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OZZA MAN — بطل حلوان الحقيقي">
+<meta name="twitter:description" content="Fly Oza over Helwan's balconies and the Nile at night. Grab the gold O rings, dodge the drones.">
+<meta name="twitter:image" content="https://ozza-man.pages.dev/preview.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="OZZA MAN">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305081a'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23ffc84d' stroke-width='7'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #05081a; overflow: hidden; }
+  body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  #game { position: fixed; inset: 0; }
+  #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 14px; color: #ffd9a0; background: #05081a; z-index: 20; transition: opacity .45s; }
+  #boot.done { opacity: 0; pointer-events: none; }
+  #boot .t { font-size: clamp(20px, 6vw, 30px); font-weight: 900; letter-spacing: .16em;
+    background: linear-gradient(180deg,#fff6da,#ffc84d 58%,#c8861a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #boot .s { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; opacity: .6 }
+  #boot .b { width: 180px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.14); overflow: hidden }
+  #boot .b i { display: block; height: 100%; width: 8%; background: linear-gradient(90deg,#ffd469,#ff9436); transition: width .2s }
+  .fallback { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #e8ecf8;
+    text-align: center; padding: 28px; font-size: 15px; line-height: 1.6 }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<div id="boot"><div class="t">OZZA MAN</div><div class="s" dir="rtl" lang="ar">بتحميل حلوان</div><div class="b"><i id="bar"></i></div></div>
+<noscript><div class="fallback" dir="rtl" lang="ar">أوزة مان محتاج JavaScript و WebGL عشان يشتغل.</div></noscript>
+<script src="./game.js?mxem0ijl"></script>
+</body>
+</html>

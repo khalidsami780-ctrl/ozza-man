@@ -1,0 +1,15 @@
+--- /tmp/main.stageA.js	2026-12-07 16:50:16.137738129 +0200
++++ /tmp/main.envfix.js	2026-12-07 16:51:04.205405489 +0200
+@@ -46,8 +46,10 @@
+ pmrem.compileEquirectangularShader();
+ new RGBELoader().load('./night.hdr', (hdr) => {
+   // dim the sky down so it reads as ambient bounce, not as daylight
+-  const d = hdr.data;
+-  for (let i = 0; i < d.length; i++) d[i] *= 0.12;
++  // (RGBELoader hands back a DataTexture: the pixel array lives on hdr.image.data, not hdr.data)
++  const d = (hdr.image && hdr.image.data) || hdr.data;
++  if (d) { for (let i = 0; i < d.length; i++) d[i] *= 0.12; }
++  hdr.needsUpdate = true;
+   scene.environment = pmrem.fromEquirectangular(hdr).texture;
+   hdr.dispose();
+ }, undefined, () => {});
